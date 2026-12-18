@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="bs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Football Quiz Online</title>
+<style>
+:root{--bg:#080d18;--panel:#111b2c;--line:#26354b;--text:#f4f7fb;--muted:#9eacc0;--green:#27d69a;--blue:#4c8dff;--red:#ff7777}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -20%,#17345a 0,#080d18 48%);color:var(--text);font:16px Arial,sans-serif;min-height:100vh}.wrap{max-width:900px;margin:auto;padding:24px 16px 50px}.brand{text-align:center;margin:18px 0 26px}.brand .ball{font-size:42px}.brand h1{font-size:clamp(28px,6vw,44px);margin:8px 0}.brand p,.muted{color:var(--muted)}.panel{background:rgba(17,27,44,.96);border:1px solid var(--line);border-radius:18px;padding:22px;margin:14px 0;box-shadow:0 12px 40px #0004}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{width:100%;padding:14px;border-radius:10px;border:1px solid var(--line);background:#0a1322;color:white;font-size:16px;margin:7px 0 13px}button{border:0;border-radius:11px;padding:14px 18px;font-weight:700;font-size:15px;cursor:pointer;background:var(--green);color:#062319}button.secondary{background:#233651;color:white}button:disabled{opacity:.4;cursor:not-allowed}.full{width:100%}.hidden{display:none!important}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.pill{display:inline-block;border:1px solid var(--line);border-radius:30px;padding:7px 12px;color:#cbd8e8;font-size:13px}.players{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}.player{background:#0b1525;border:1px solid var(--line);padding:12px;border-radius:11px}.player strong{display:block}.player small{color:var(--muted)}.progress{height:7px;background:#26354b;border-radius:9px;overflow:hidden;margin:16px 0}.progress span{display:block;height:100%;background:var(--green);width:0}.question{font-size:clamp(21px,4vw,30px);line-height:1.35;margin:24px 0}.answerline{display:flex;gap:9px}.answerline input{flex:1;min-width:0}.score{font-size:25px;color:var(--green);font-weight:800}.result{border-bottom:1px solid var(--line);padding:12px 0}.correct{color:var(--green)}.wrong{color:var(--red)}.timer{font-size:25px;font-weight:800;color:var(--green);font-variant-numeric:tabular-nums}.timer.low{color:var(--red)}.tag-easy{color:#53e6aa}.tag-medium{color:#70a7ff}.tag-hard{color:#ffc46a}.tag-elite{color:#df9cff}.hint{font-size:13px;color:var(--muted);line-height:1.5}@media(max-width:600px){.grid{grid-template-columns:1fr}.panel{padding:17px}.answerline{flex-direction:column}}
+</style></head><body><main class="wrap">
+<header class="brand"><div class="ball">⚽</div><h1>FOOTBALL QUIZ</h1><p>Koliko stvarno poznaješ fudbal?</p></header>
+<section id="home" class="panel"><h2>Dobro došao!</h2><p class="muted">Napravi online partiju ili se pridruži prijateljima. Do 10 igrača, bez API ključa.</p><label>Ime igrača</label><input id="playerName" class="field" maxlength="18" placeholder="Unesi ime"><div class="grid"><div><button class="full" id="createBtn">Create Party</button></div><div><input id="joinCode" class="field" placeholder="PARTY KOD" maxlength="4"><button class="secondary full" id="joinBtn">Join Party</button></div></div><p class="hint">Baza ima 600 pitanja: 150 Easy, 200 Medium, 150 Hard i 100 Elite. Svaka partija bira 50 nasumičnih pitanja (15 Easy, 15 Medium, 10 Hard i 10 Elite). Svako pitanje ima 20 sekundi.</p><p class="hint">Odgovori se provjeravaju po tačnom pisanju i poznatim izgovornim varijantama na bosanskom. Pitanja o igračima mogu imati više tačnih odgovora.</p><div id="error" class="wrong"></div></section>
+<section id="lobby" class="panel hidden"><div class="row"><div><span class="pill">PARTY KOD</span><h2 id="partyCode" style="letter-spacing:5px"></h2></div><span class="pill" id="playerCount"></span></div><p class="muted">Pošalji kod prijateljima. Maksimalno 10 igrača.</p><div id="lobbyPlayers" class="players"></div><button id="startBtn" class="full" style="margin-top:18px">Započni igru</button><p class="muted" id="hostNote"></p></section>
+<section id="game" class="panel hidden"><div class="row"><span id="levelPill" class="pill"></span><span id="questionNumber" class="pill"></span><span id="timer" class="timer">20s</span><span id="myScore" class="score">0 pts</span></div><div class="progress"><span id="progressBar"></span></div><div id="questionText" class="question"></div><p id="questionHint" class="hint"></p><div id="answerArea" class="answerline"><input id="answerInput" class="field" placeholder="Tvoj odgovor..." autocomplete="off" maxlength="100"><button id="submitBtn">Potvrdi</button></div><p id="answerStatus" class="muted"></p><div class="row" style="margin-top:20px"><span class="muted" id="submittedCount"></span><button id="nextBtn" class="secondary hidden">Sljedeće pitanje →</button></div><h3>Igrači</h3><div id="gamePlayers" class="players"></div></section>
+<section id="finish" class="panel hidden"><h2>🏆 Rezultati partije</h2><p class="muted">Ukupni poeni i bodovi za svaki odgovor.</p><div id="finalScores"></div><button class="secondary full" onclick="location.reload()" style="margin-top:20px">Nazad na početak</button></section>
+</main><script src="/socket.io/socket.io.js"></script><script>
+const socket=io();let room=null;const $=id=>document.getElementById(id);
+const points={easy:5,medium:10,hard:15,elite:20};
+const labels={easy:"EASY · 5 bodova",medium:"MEDIUM · 10 bodova",hard:"HARD · 15 bodova",elite:"ELITE · 20 bodova"};
+function show(id){["home","lobby","game","finish"].forEach(x=>$(x).classList.toggle("hidden",x!==id))}
+function err(s){$("error").textContent=s||""}
+function name(){return $("playerName").value.trim()||"Igrač"}
+function handle(res){if(!res.ok){err(res.error);return}err("");room=res.room;render()}
+$("createBtn").onclick=()=>socket.emit("party:create",{name:name()},handle);
+$("joinBtn").onclick=()=>socket.emit("party:join",{name:name(),code:$("joinCode").value.trim()},handle);
+$("startBtn").onclick=()=>socket.emit("party:start");
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(){
+ if(!room)return;
+ if(room.status==="lobby"){show("lobby");$("partyCode").textContent=room.code;$("playerCount").textContent=room.players.length+"/10 igrača";$("lobbyPlayers").innerHTML=room.players.map(p=>`<div class="player"><strong>${escapeHtml(p.name)}</strong><small>${p.id===room.hostId?"Domaćin":"U čekaonici"}</small></div>`).join("");$("startBtn").classList.toggle("hidden",socket.id!==room.hostId);$("hostNote").textContent=socket.id===room.hostId?"Ti si domaćin. Pokreni igru kada su svi ušli.":"Čeka se da domaćin pokrene igru.";return}
+ if(room.status==="playing"){
+  show("game");const q=room.current;const mine=room.players.find(p=>p.id===socket.id);const submitted=room.submitted.includes(socket.id);
+  $("levelPill").textContent=labels[q.level];$("levelPill").className="pill tag-"+q.level;$("questionNumber").textContent=`Pitanje ${room.questionIndex+1}/${room.totalQuestions}`;$("progressBar").style.width=((room.questionIndex+1)/room.totalQuestions*100)+"%";$("questionText").textContent=q.question;
+  $("questionHint").textContent=q.kind==="club_history"?"Pogodi igrača koji je nastupao za SVE navedene klubove. Moguće je više tačnih odgovora.":"";
+  $("myScore").textContent=(mine?.score||0)+" pts";$("answerInput").disabled=submitted;$("submitBtn").disabled=submitted;$("answerArea").classList.toggle("hidden",submitted);
+  $("answerStatus").textContent=submitted?"Odgovor je zabilježen. Čeka se ostale igrače.":"";
+  $("submittedCount").textContent=`Odgovorilo: ${room.submitted.length}/${room.players.length}`;
+  $("nextBtn").classList.toggle("hidden",socket.id!==room.hostId||room.submitted.length!==room.players.length);
+  $("gamePlayers").innerHTML=room.players.map(p=>`<div class="player"><strong>${escapeHtml(p.name)}</strong><small>${p.score} bodova ${room.submitted.includes(p.id)?"· gotovo":""}</small></div>`).join("");
+  updateTimer();return;
+ }
+ if(room.status==="finished"){
+  show("finish");$("finalScores").innerHTML=[...room.players].sort((a,b)=>b.score-a.score).map((p,i)=>`<div class="result"><div class="row"><strong>${i+1}. ${escapeHtml(p.name)}</strong><span class="score">${p.score} bodova</span></div>${p.answers.map((a,j)=>`<div class="result"><span class="muted">${j+1}. [${labels[a.level]}] ${escapeHtml(a.question)}</span><br><span class="${a.correct?"correct":"wrong"}">${a.correct?"✓":"✗"} Tvoj odgovor: ${escapeHtml(a.given||"—")} · +${a.points} bodova${a.timedOut?" · isteklo vrijeme":""}</span>${a.correct?"":`<br><small class="muted">Tačan odgovor: ${escapeHtml(a.expected)}</small>`}</div>`).join("")}</div>`).join("");
+ }
+}
+function updateTimer(){
+ if(!room||room.status!=="playing"||!room.deadline)return;
+ const left=Math.max(0,Math.ceil((room.deadline-Date.now())/1000));$("timer").textContent=left+"s";$("timer").classList.toggle("low",left<=5);
+}
+setInterval(updateTimer,200);
+$("submitBtn").onclick=submitAnswer;$("answerInput").addEventListener("keydown",e=>{if(e.key==="Enter")submitAnswer()});
+function submitAnswer(){const a=$("answerInput").value.trim();if(!a||!room||room.submitted.includes(socket.id))return;$("submitBtn").disabled=true;socket.emit("answer:submit",{answer:a});}
+$("nextBtn").onclick=()=>socket.emit("question:next");
+socket.on("room:update",r=>{room=r;render()});
+socket.on("question:allSubmitted",()=>{if(room){$("answerStatus").textContent="Svi su odgovorili! Domaćin može preći na sljedeće pitanje.";if(socket.id===room.hostId)$("nextBtn").classList.remove("hidden")}});
+socket.on("question:timeup",()=>{$("answerStatus").textContent="Vrijeme je isteklo! Domaćin može preći na sljedeće pitanje."});
+socket.on("game:error",m=>alert(m));
+</script></body></html>
