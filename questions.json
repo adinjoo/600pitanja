@@ -1,0 +1,7208 @@
+[
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2023. godine?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski klupski prvak 2023. godine?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2024. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski klupski prvak 2024. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2025. godine?",
+    "accepted": [
+      "Paris Saint-Germain"
+    ],
+    "aliases": [
+      "PSG",
+      "PSŽ",
+      "Pari Sen Žermen",
+      "Paris SG"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski klupski prvak 2025. godine?",
+    "accepted": [
+      "Paris Saint-Germain"
+    ],
+    "aliases": [
+      "PSG",
+      "PSŽ",
+      "Pari Sen Žermen",
+      "Paris SG"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 1992/93?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 1992/93?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 1993/94?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 1993/94?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 1994/95?",
+    "accepted": [
+      "Blackburn Rovers"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 1994/95?",
+    "accepted": [
+      "Blackburn Rovers"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 1995/96?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 1995/96?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 1996/97?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 1996/97?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 1997/98?",
+    "accepted": [
+      "Arsenal"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 1997/98?",
+    "accepted": [
+      "Arsenal"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 1998/99?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 1998/99?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 1999/00?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 1999/00?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2000/01?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2000/01?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2001/02?",
+    "accepted": [
+      "Arsenal"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2001/02?",
+    "accepted": [
+      "Arsenal"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2002/03?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2002/03?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2003/04?",
+    "accepted": [
+      "Arsenal"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2003/04?",
+    "accepted": [
+      "Arsenal"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2004/05?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2004/05?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2005/06?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2005/06?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2006/07?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2006/07?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2007/08?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2007/08?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2008/09?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2008/09?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2009/10?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2009/10?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2010/11?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2010/11?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2011/12?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2011/12?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2012/13?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2012/13?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2013/14?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2013/14?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2014/15?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2014/15?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2015/16?",
+    "accepted": [
+      "Leicester City"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2015/16?",
+    "accepted": [
+      "Leicester City"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2016/17?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2016/17?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2017/18?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2017/18?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2018/19?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2018/19?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2019/20?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2019/20?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2020/21?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2020/21?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2021/22?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2021/22?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2022/23?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2022/23?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2023/24?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2023/24?",
+    "accepted": [
+      "Manchester City"
+    ],
+    "aliases": [
+      "Mančester Siti",
+      "Mancester Siti",
+      "Man City"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koji klub je osvojio Premier ligu u sezoni 2024/25?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio prvak engleske Premier lige u sezoni 2024/25?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1930. godine?",
+    "accepted": [
+      "Uruguay"
+    ],
+    "aliases": [
+      "Urugvaj"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1930. godine?",
+    "accepted": [
+      "Uruguay"
+    ],
+    "aliases": [
+      "Urugvaj"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1934. godine?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1934. godine?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1938. godine?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1938. godine?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1950. godine?",
+    "accepted": [
+      "Uruguay"
+    ],
+    "aliases": [
+      "Urugvaj"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1950. godine?",
+    "accepted": [
+      "Uruguay"
+    ],
+    "aliases": [
+      "Urugvaj"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1954. godine?",
+    "accepted": [
+      "West Germany"
+    ],
+    "aliases": [
+      "Zapadna Njemačka",
+      "Zapadna Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1954. godine?",
+    "accepted": [
+      "West Germany"
+    ],
+    "aliases": [
+      "Zapadna Njemačka",
+      "Zapadna Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1958. godine?",
+    "accepted": [
+      "Brazil"
+    ],
+    "aliases": [
+      "Brasíl"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1958. godine?",
+    "accepted": [
+      "Brazil"
+    ],
+    "aliases": [
+      "Brasíl"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1962. godine?",
+    "accepted": [
+      "Brazil"
+    ],
+    "aliases": [
+      "Brasíl"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1962. godine?",
+    "accepted": [
+      "Brazil"
+    ],
+    "aliases": [
+      "Brasíl"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1966. godine?",
+    "accepted": [
+      "England"
+    ],
+    "aliases": [
+      "Engleska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1966. godine?",
+    "accepted": [
+      "England"
+    ],
+    "aliases": [
+      "Engleska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1970. godine?",
+    "accepted": [
+      "Brazil"
+    ],
+    "aliases": [
+      "Brasíl"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1970. godine?",
+    "accepted": [
+      "Brazil"
+    ],
+    "aliases": [
+      "Brasíl"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1974. godine?",
+    "accepted": [
+      "West Germany"
+    ],
+    "aliases": [
+      "Zapadna Njemačka",
+      "Zapadna Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1974. godine?",
+    "accepted": [
+      "West Germany"
+    ],
+    "aliases": [
+      "Zapadna Njemačka",
+      "Zapadna Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1978. godine?",
+    "accepted": [
+      "Argentina"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1978. godine?",
+    "accepted": [
+      "Argentina"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1982. godine?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1982. godine?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1986. godine?",
+    "accepted": [
+      "Argentina"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1986. godine?",
+    "accepted": [
+      "Argentina"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1990. godine?",
+    "accepted": [
+      "West Germany"
+    ],
+    "aliases": [
+      "Zapadna Njemačka",
+      "Zapadna Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1990. godine?",
+    "accepted": [
+      "West Germany"
+    ],
+    "aliases": [
+      "Zapadna Njemačka",
+      "Zapadna Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1994. godine?",
+    "accepted": [
+      "Brazil"
+    ],
+    "aliases": [
+      "Brasíl"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1994. godine?",
+    "accepted": [
+      "Brazil"
+    ],
+    "aliases": [
+      "Brasíl"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1998. godine?",
+    "accepted": [
+      "France"
+    ],
+    "aliases": [
+      "Francuska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 1998. godine?",
+    "accepted": [
+      "France"
+    ],
+    "aliases": [
+      "Francuska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2002. godine?",
+    "accepted": [
+      "Brazil"
+    ],
+    "aliases": [
+      "Brasíl"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 2002. godine?",
+    "accepted": [
+      "Brazil"
+    ],
+    "aliases": [
+      "Brasíl"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2006. godine?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 2006. godine?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2010. godine?",
+    "accepted": [
+      "Spain"
+    ],
+    "aliases": [
+      "Španija",
+      "Spanija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 2010. godine?",
+    "accepted": [
+      "Spain"
+    ],
+    "aliases": [
+      "Španija",
+      "Spanija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2014. godine?",
+    "accepted": [
+      "Germany"
+    ],
+    "aliases": [
+      "Njemačka",
+      "Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 2014. godine?",
+    "accepted": [
+      "Germany"
+    ],
+    "aliases": [
+      "Njemačka",
+      "Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2018. godine?",
+    "accepted": [
+      "France"
+    ],
+    "aliases": [
+      "Francuska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 2018. godine?",
+    "accepted": [
+      "France"
+    ],
+    "aliases": [
+      "Francuska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2022. godine?",
+    "accepted": [
+      "Argentina"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio svjetski prvak u fudbalu 2022. godine?",
+    "accepted": [
+      "Argentina"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 1960. godine?",
+    "accepted": [
+      "Soviet Union"
+    ],
+    "aliases": [
+      "SSSR",
+      "Sovjetski Savez"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 1960?",
+    "accepted": [
+      "Soviet Union"
+    ],
+    "aliases": [
+      "SSSR",
+      "Sovjetski Savez"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 1964. godine?",
+    "accepted": [
+      "Spain"
+    ],
+    "aliases": [
+      "Španija",
+      "Spanija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 1964?",
+    "accepted": [
+      "Spain"
+    ],
+    "aliases": [
+      "Španija",
+      "Spanija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 1968. godine?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 1968?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 1972. godine?",
+    "accepted": [
+      "West Germany"
+    ],
+    "aliases": [
+      "Zapadna Njemačka",
+      "Zapadna Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 1972?",
+    "accepted": [
+      "West Germany"
+    ],
+    "aliases": [
+      "Zapadna Njemačka",
+      "Zapadna Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 1976. godine?",
+    "accepted": [
+      "Czechoslovakia"
+    ],
+    "aliases": [
+      "Čehoslovačka",
+      "Cehoslovacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 1976?",
+    "accepted": [
+      "Czechoslovakia"
+    ],
+    "aliases": [
+      "Čehoslovačka",
+      "Cehoslovacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 1980. godine?",
+    "accepted": [
+      "West Germany"
+    ],
+    "aliases": [
+      "Zapadna Njemačka",
+      "Zapadna Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 1980?",
+    "accepted": [
+      "West Germany"
+    ],
+    "aliases": [
+      "Zapadna Njemačka",
+      "Zapadna Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 1984. godine?",
+    "accepted": [
+      "France"
+    ],
+    "aliases": [
+      "Francuska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 1984?",
+    "accepted": [
+      "France"
+    ],
+    "aliases": [
+      "Francuska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 1988. godine?",
+    "accepted": [
+      "Netherlands"
+    ],
+    "aliases": [
+      "Holandija",
+      "Nizozemska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 1988?",
+    "accepted": [
+      "Netherlands"
+    ],
+    "aliases": [
+      "Holandija",
+      "Nizozemska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 1992. godine?",
+    "accepted": [
+      "Denmark"
+    ],
+    "aliases": [
+      "Danska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 1992?",
+    "accepted": [
+      "Denmark"
+    ],
+    "aliases": [
+      "Danska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 1996. godine?",
+    "accepted": [
+      "Germany"
+    ],
+    "aliases": [
+      "Njemačka",
+      "Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 1996?",
+    "accepted": [
+      "Germany"
+    ],
+    "aliases": [
+      "Njemačka",
+      "Njemacka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 2000. godine?",
+    "accepted": [
+      "France"
+    ],
+    "aliases": [
+      "Francuska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 2000?",
+    "accepted": [
+      "France"
+    ],
+    "aliases": [
+      "Francuska"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 2004. godine?",
+    "accepted": [
+      "Greece"
+    ],
+    "aliases": [
+      "Grčka",
+      "Grcka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 2004?",
+    "accepted": [
+      "Greece"
+    ],
+    "aliases": [
+      "Grčka",
+      "Grcka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 2008. godine?",
+    "accepted": [
+      "Spain"
+    ],
+    "aliases": [
+      "Španija",
+      "Spanija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 2008?",
+    "accepted": [
+      "Spain"
+    ],
+    "aliases": [
+      "Španija",
+      "Spanija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 2012. godine?",
+    "accepted": [
+      "Spain"
+    ],
+    "aliases": [
+      "Španija",
+      "Spanija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 2012?",
+    "accepted": [
+      "Spain"
+    ],
+    "aliases": [
+      "Španija",
+      "Spanija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 2016. godine?",
+    "accepted": [
+      "Portugal"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 2016?",
+    "accepted": [
+      "Portugal"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 2020. godine?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 2020?",
+    "accepted": [
+      "Italy"
+    ],
+    "aliases": [
+      "Italija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Evropsko prvenstvo (EURO) 2024. godine?",
+    "accepted": [
+      "Spain"
+    ],
+    "aliases": [
+      "Španija",
+      "Spanija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "easy",
+    "question": "Ko je bio evropski prvak u fudbalu na turniru 2024?",
+    "accepted": [
+      "Spain"
+    ],
+    "aliases": [
+      "Španija",
+      "Spanija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2000. godine?",
+    "accepted": [
+      "Luís Figo"
+    ],
+    "aliases": [
+      "Luis Figo"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2000. godinu?",
+    "accepted": [
+      "Luís Figo"
+    ],
+    "aliases": [
+      "Luis Figo"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2001. godine?",
+    "accepted": [
+      "Michael Owen"
+    ],
+    "aliases": [
+      "Majkl Oven",
+      "Owen"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2001. godinu?",
+    "accepted": [
+      "Michael Owen"
+    ],
+    "aliases": [
+      "Majkl Oven",
+      "Owen"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2002. godine?",
+    "accepted": [
+      "Ronaldo"
+    ],
+    "aliases": [
+      "Ronaldo Nazario"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2002. godinu?",
+    "accepted": [
+      "Ronaldo"
+    ],
+    "aliases": [
+      "Ronaldo Nazario"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2003. godine?",
+    "accepted": [
+      "Pavel Nedvěd"
+    ],
+    "aliases": [
+      "Pavel Nedved"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2003. godinu?",
+    "accepted": [
+      "Pavel Nedvěd"
+    ],
+    "aliases": [
+      "Pavel Nedved"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2004. godine?",
+    "accepted": [
+      "Andriy Shevchenko"
+    ],
+    "aliases": [
+      "Andrij Ševčenko",
+      "Andrij Shevchenko"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2004. godinu?",
+    "accepted": [
+      "Andriy Shevchenko"
+    ],
+    "aliases": [
+      "Andrij Ševčenko",
+      "Andrij Shevchenko"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2005. godine?",
+    "accepted": [
+      "Ronaldinho"
+    ],
+    "aliases": [
+      "Ronaldinjo"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2005. godinu?",
+    "accepted": [
+      "Ronaldinho"
+    ],
+    "aliases": [
+      "Ronaldinjo"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2006. godine?",
+    "accepted": [
+      "Fabio Cannavaro"
+    ],
+    "aliases": [
+      "Fabio Kanavaro"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2006. godinu?",
+    "accepted": [
+      "Fabio Cannavaro"
+    ],
+    "aliases": [
+      "Fabio Kanavaro"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2007. godine?",
+    "accepted": [
+      "Kaká"
+    ],
+    "aliases": [
+      "Kaka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2007. godinu?",
+    "accepted": [
+      "Kaká"
+    ],
+    "aliases": [
+      "Kaka"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2008. godine?",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2008. godinu?",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2009. godine?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2009. godinu?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2010. godine?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2010. godinu?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2011. godine?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2011. godinu?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2012. godine?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2012. godinu?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2013. godine?",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2013. godinu?",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2014. godine?",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2014. godinu?",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2015. godine?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2015. godinu?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2016. godine?",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2016. godinu?",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2017. godine?",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2017. godinu?",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2018. godine?",
+    "accepted": [
+      "Luka Modrić"
+    ],
+    "aliases": [
+      "Luka Modric"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2018. godinu?",
+    "accepted": [
+      "Luka Modrić"
+    ],
+    "aliases": [
+      "Luka Modric"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2019. godine?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2019. godinu?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2021. godine?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2021. godinu?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2022. godine?",
+    "accepted": [
+      "Karim Benzema"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2022. godinu?",
+    "accepted": [
+      "Karim Benzema"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2023. godine?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2023. godinu?",
+    "accepted": [
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2024. godine?",
+    "accepted": [
+      "Rodri"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2024. godinu?",
+    "accepted": [
+      "Rodri"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je osvojio mušku Zlatnu loptu 2025. godine?",
+    "accepted": [
+      "Ousmane Dembélé"
+    ],
+    "aliases": [
+      "Usman Dembele",
+      "Ousmane Dembele",
+      "Dembele"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 2025. godinu?",
+    "accepted": [
+      "Ousmane Dembélé"
+    ],
+    "aliases": [
+      "Usman Dembele",
+      "Ousmane Dembele",
+      "Dembele"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1984. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1984. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1985. godine?",
+    "accepted": [
+      "Juventus"
+    ],
+    "aliases": [
+      "Juve"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1985. godine?",
+    "accepted": [
+      "Juventus"
+    ],
+    "aliases": [
+      "Juve"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1986. godine?",
+    "accepted": [
+      "Steaua București"
+    ],
+    "aliases": [
+      "Steaua Bukurešt",
+      "FCSB"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1986. godine?",
+    "accepted": [
+      "Steaua București"
+    ],
+    "aliases": [
+      "Steaua Bukurešt",
+      "FCSB"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1987. godine?",
+    "accepted": [
+      "Porto"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1987. godine?",
+    "accepted": [
+      "Porto"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1988. godine?",
+    "accepted": [
+      "PSV Eindhoven"
+    ],
+    "aliases": [
+      "PSV"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1988. godine?",
+    "accepted": [
+      "PSV Eindhoven"
+    ],
+    "aliases": [
+      "PSV"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1989. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1989. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1990. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1990. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1991. godine?",
+    "accepted": [
+      "Crvena zvezda"
+    ],
+    "aliases": [
+      "Crvena Zvezda",
+      "Red Star Belgrade",
+      "Crvena Zvezda Beograd"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1991. godine?",
+    "accepted": [
+      "Crvena zvezda"
+    ],
+    "aliases": [
+      "Crvena Zvezda",
+      "Red Star Belgrade",
+      "Crvena Zvezda Beograd"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1992. godine?",
+    "accepted": [
+      "Barcelona"
+    ],
+    "aliases": [
+      "Barselona",
+      "Barca"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1992. godine?",
+    "accepted": [
+      "Barcelona"
+    ],
+    "aliases": [
+      "Barselona",
+      "Barca"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1993. godine?",
+    "accepted": [
+      "Marseille"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1993. godine?",
+    "accepted": [
+      "Marseille"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1994. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1994. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1995. godine?",
+    "accepted": [
+      "Ajax"
+    ],
+    "aliases": [
+      "Ajaks"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1995. godine?",
+    "accepted": [
+      "Ajax"
+    ],
+    "aliases": [
+      "Ajaks"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1996. godine?",
+    "accepted": [
+      "Juventus"
+    ],
+    "aliases": [
+      "Juve"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1996. godine?",
+    "accepted": [
+      "Juventus"
+    ],
+    "aliases": [
+      "Juve"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1997. godine?",
+    "accepted": [
+      "Borussia Dortmund"
+    ],
+    "aliases": [
+      "Borusija Dortmund",
+      "Dortmund"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1997. godine?",
+    "accepted": [
+      "Borussia Dortmund"
+    ],
+    "aliases": [
+      "Borusija Dortmund",
+      "Dortmund"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1998. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1998. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1999. godine?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 1999. godine?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2000. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2000. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2001. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2001. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2002. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2002. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2003. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2003. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2004. godine?",
+    "accepted": [
+      "Porto"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2004. godine?",
+    "accepted": [
+      "Porto"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2005. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2005. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2006. godine?",
+    "accepted": [
+      "Barcelona"
+    ],
+    "aliases": [
+      "Barselona",
+      "Barca"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2006. godine?",
+    "accepted": [
+      "Barcelona"
+    ],
+    "aliases": [
+      "Barselona",
+      "Barca"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2007. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2007. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2008. godine?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2008. godine?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2009. godine?",
+    "accepted": [
+      "Barcelona"
+    ],
+    "aliases": [
+      "Barselona",
+      "Barca"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2009. godine?",
+    "accepted": [
+      "Barcelona"
+    ],
+    "aliases": [
+      "Barselona",
+      "Barca"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2010. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2010. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2011. godine?",
+    "accepted": [
+      "Barcelona"
+    ],
+    "aliases": [
+      "Barselona",
+      "Barca"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2011. godine?",
+    "accepted": [
+      "Barcelona"
+    ],
+    "aliases": [
+      "Barselona",
+      "Barca"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2012. godine?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2012. godine?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2013. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2013. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2014. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2014. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2015. godine?",
+    "accepted": [
+      "Barcelona"
+    ],
+    "aliases": [
+      "Barselona",
+      "Barca"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2015. godine?",
+    "accepted": [
+      "Barcelona"
+    ],
+    "aliases": [
+      "Barselona",
+      "Barca"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2016. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2016. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2017. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2017. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2018. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2018. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2019. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2019. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2020. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2020. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2021. godine?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2021. godine?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 2022. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio evropski klupski prvak 2022. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1990. godine?",
+    "accepted": [
+      "Juventus"
+    ],
+    "aliases": [
+      "Juve"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1990. godine?",
+    "accepted": [
+      "Juventus"
+    ],
+    "aliases": [
+      "Juve"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1991. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1991. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1992. godine?",
+    "accepted": [
+      "Ajax"
+    ],
+    "aliases": [
+      "Ajaks"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1992. godine?",
+    "accepted": [
+      "Ajax"
+    ],
+    "aliases": [
+      "Ajaks"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1993. godine?",
+    "accepted": [
+      "Juventus"
+    ],
+    "aliases": [
+      "Juve"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1993. godine?",
+    "accepted": [
+      "Juventus"
+    ],
+    "aliases": [
+      "Juve"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1994. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1994. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1995. godine?",
+    "accepted": [
+      "Parma"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1995. godine?",
+    "accepted": [
+      "Parma"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1996. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1996. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1997. godine?",
+    "accepted": [
+      "Schalke"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1997. godine?",
+    "accepted": [
+      "Schalke"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1998. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1998. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1999. godine?",
+    "accepted": [
+      "Parma"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1999. godine?",
+    "accepted": [
+      "Parma"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2000. godine?",
+    "accepted": [
+      "Galatasaray"
+    ],
+    "aliases": [
+      "Galata Saraj"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2000. godine?",
+    "accepted": [
+      "Galatasaray"
+    ],
+    "aliases": [
+      "Galata Saraj"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2001. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2001. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2002. godine?",
+    "accepted": [
+      "Feyenoord"
+    ],
+    "aliases": [
+      "Fejenord"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2002. godine?",
+    "accepted": [
+      "Feyenoord"
+    ],
+    "aliases": [
+      "Fejenord"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2003. godine?",
+    "accepted": [
+      "Porto"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2003. godine?",
+    "accepted": [
+      "Porto"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2004. godine?",
+    "accepted": [
+      "Valencia"
+    ],
+    "aliases": [
+      "Valensija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2004. godine?",
+    "accepted": [
+      "Valencia"
+    ],
+    "aliases": [
+      "Valensija"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2005. godine?",
+    "accepted": [
+      "CSKA Moskva"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2005. godine?",
+    "accepted": [
+      "CSKA Moskva"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2006. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2006. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2007. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2007. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2008. godine?",
+    "accepted": [
+      "Zenit"
+    ],
+    "aliases": [
+      "Zenit Sankt Peterburg"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2008. godine?",
+    "accepted": [
+      "Zenit"
+    ],
+    "aliases": [
+      "Zenit Sankt Peterburg"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2009. godine?",
+    "accepted": [
+      "Shakhtar Donetsk"
+    ],
+    "aliases": [
+      "Šahtar Donjeck",
+      "Sahtar Donjeck"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2009. godine?",
+    "accepted": [
+      "Shakhtar Donetsk"
+    ],
+    "aliases": [
+      "Šahtar Donjeck",
+      "Sahtar Donjeck"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2010. godine?",
+    "accepted": [
+      "Atlético de Madrid"
+    ],
+    "aliases": [
+      "Atletiko Madrid",
+      "Atletiko"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2010. godine?",
+    "accepted": [
+      "Atlético de Madrid"
+    ],
+    "aliases": [
+      "Atletiko Madrid",
+      "Atletiko"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2011. godine?",
+    "accepted": [
+      "Porto"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2011. godine?",
+    "accepted": [
+      "Porto"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2012. godine?",
+    "accepted": [
+      "Atlético de Madrid"
+    ],
+    "aliases": [
+      "Atletiko Madrid",
+      "Atletiko"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2012. godine?",
+    "accepted": [
+      "Atlético de Madrid"
+    ],
+    "aliases": [
+      "Atletiko Madrid",
+      "Atletiko"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2013. godine?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2013. godine?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2014. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2014. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2015. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2015. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2016. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2016. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2017. godine?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2017. godine?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2018. godine?",
+    "accepted": [
+      "Atlético de Madrid"
+    ],
+    "aliases": [
+      "Atletiko Madrid",
+      "Atletiko"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2018. godine?",
+    "accepted": [
+      "Atlético de Madrid"
+    ],
+    "aliases": [
+      "Atletiko Madrid",
+      "Atletiko"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2019. godine?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2019. godine?",
+    "accepted": [
+      "Chelsea"
+    ],
+    "aliases": [
+      "Čelzi",
+      "Celzi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2020. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2020. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2021. godine?",
+    "accepted": [
+      "Villarreal"
+    ],
+    "aliases": [
+      "Vijareal"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2021. godine?",
+    "accepted": [
+      "Villarreal"
+    ],
+    "aliases": [
+      "Vijareal"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2022. godine?",
+    "accepted": [
+      "Eintracht Frankfurt"
+    ],
+    "aliases": [
+      "Ajntraht Frankfurt",
+      "Frankfurt"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2022. godine?",
+    "accepted": [
+      "Eintracht Frankfurt"
+    ],
+    "aliases": [
+      "Ajntraht Frankfurt",
+      "Frankfurt"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2023. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2023. godine?",
+    "accepted": [
+      "Sevilla"
+    ],
+    "aliases": [
+      "Sevilja"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2024. godine?",
+    "accepted": [
+      "Atalanta"
+    ],
+    "aliases": [
+      "Atalanta Bergamo"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2024. godine?",
+    "accepted": [
+      "Atalanta"
+    ],
+    "aliases": [
+      "Atalanta Bergamo"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 2025. godine?",
+    "accepted": [
+      "Tottenham Hotspur"
+    ],
+    "aliases": [
+      "Totenhem",
+      "Tottenham"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "medium",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 2025. godine?",
+    "accepted": [
+      "Tottenham Hotspur"
+    ],
+    "aliases": [
+      "Totenhem",
+      "Tottenham"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1963. godine?",
+    "accepted": [
+      "Lev Yashin"
+    ],
+    "aliases": [
+      "Lev Jašin"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1963. godinu?",
+    "accepted": [
+      "Lev Yashin"
+    ],
+    "aliases": [
+      "Lev Jašin"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1964. godine?",
+    "accepted": [
+      "Denis Law"
+    ],
+    "aliases": [
+      "Denis Lo"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1964. godinu?",
+    "accepted": [
+      "Denis Law"
+    ],
+    "aliases": [
+      "Denis Lo"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1965. godine?",
+    "accepted": [
+      "Eusébio"
+    ],
+    "aliases": [
+      "Eusebio"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1965. godinu?",
+    "accepted": [
+      "Eusébio"
+    ],
+    "aliases": [
+      "Eusebio"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1966. godine?",
+    "accepted": [
+      "Bobby Charlton"
+    ],
+    "aliases": [
+      "Bobi Čarlton"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1966. godinu?",
+    "accepted": [
+      "Bobby Charlton"
+    ],
+    "aliases": [
+      "Bobi Čarlton"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1967. godine?",
+    "accepted": [
+      "Flórián Albert"
+    ],
+    "aliases": [
+      "Florian Albert"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1967. godinu?",
+    "accepted": [
+      "Flórián Albert"
+    ],
+    "aliases": [
+      "Florian Albert"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1968. godine?",
+    "accepted": [
+      "George Best"
+    ],
+    "aliases": [
+      "Džordž Best"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1968. godinu?",
+    "accepted": [
+      "George Best"
+    ],
+    "aliases": [
+      "Džordž Best"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1969. godine?",
+    "accepted": [
+      "Gianni Rivera"
+    ],
+    "aliases": [
+      "Đani Rivera"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1969. godinu?",
+    "accepted": [
+      "Gianni Rivera"
+    ],
+    "aliases": [
+      "Đani Rivera"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1970. godine?",
+    "accepted": [
+      "Gerd Müller"
+    ],
+    "aliases": [
+      "Gerd Muller"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1970. godinu?",
+    "accepted": [
+      "Gerd Müller"
+    ],
+    "aliases": [
+      "Gerd Muller"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1971. godine?",
+    "accepted": [
+      "Johan Cruyff"
+    ],
+    "aliases": [
+      "Johan Krojf",
+      "Cruyff",
+      "Krojf"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1971. godinu?",
+    "accepted": [
+      "Johan Cruyff"
+    ],
+    "aliases": [
+      "Johan Krojf",
+      "Cruyff",
+      "Krojf"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1972. godine?",
+    "accepted": [
+      "Franz Beckenbauer"
+    ],
+    "aliases": [
+      "Franc Bekenbauer",
+      "Beckenbauer"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1972. godinu?",
+    "accepted": [
+      "Franz Beckenbauer"
+    ],
+    "aliases": [
+      "Franc Bekenbauer",
+      "Beckenbauer"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1973. godine?",
+    "accepted": [
+      "Johan Cruyff"
+    ],
+    "aliases": [
+      "Johan Krojf",
+      "Cruyff",
+      "Krojf"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1973. godinu?",
+    "accepted": [
+      "Johan Cruyff"
+    ],
+    "aliases": [
+      "Johan Krojf",
+      "Cruyff",
+      "Krojf"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1974. godine?",
+    "accepted": [
+      "Johan Cruyff"
+    ],
+    "aliases": [
+      "Johan Krojf",
+      "Cruyff",
+      "Krojf"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1974. godinu?",
+    "accepted": [
+      "Johan Cruyff"
+    ],
+    "aliases": [
+      "Johan Krojf",
+      "Cruyff",
+      "Krojf"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1975. godine?",
+    "accepted": [
+      "Oleh Blokhin"
+    ],
+    "aliases": [
+      "Oleg Blohin"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1975. godinu?",
+    "accepted": [
+      "Oleh Blokhin"
+    ],
+    "aliases": [
+      "Oleg Blohin"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1976. godine?",
+    "accepted": [
+      "Franz Beckenbauer"
+    ],
+    "aliases": [
+      "Franc Bekenbauer",
+      "Beckenbauer"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1976. godinu?",
+    "accepted": [
+      "Franz Beckenbauer"
+    ],
+    "aliases": [
+      "Franc Bekenbauer",
+      "Beckenbauer"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1977. godine?",
+    "accepted": [
+      "Allan Simonsen"
+    ],
+    "aliases": [
+      "Alan Simonsen"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1977. godinu?",
+    "accepted": [
+      "Allan Simonsen"
+    ],
+    "aliases": [
+      "Alan Simonsen"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1978. godine?",
+    "accepted": [
+      "Kevin Keegan"
+    ],
+    "aliases": [
+      "Kevin Kigen"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1978. godinu?",
+    "accepted": [
+      "Kevin Keegan"
+    ],
+    "aliases": [
+      "Kevin Kigen"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1979. godine?",
+    "accepted": [
+      "Kevin Keegan"
+    ],
+    "aliases": [
+      "Kevin Kigen"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1979. godinu?",
+    "accepted": [
+      "Kevin Keegan"
+    ],
+    "aliases": [
+      "Kevin Kigen"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1980. godine?",
+    "accepted": [
+      "Karl-Heinz Rummenigge"
+    ],
+    "aliases": [
+      "Karl Hajnz Rumenige",
+      "Rummenigge"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1980. godinu?",
+    "accepted": [
+      "Karl-Heinz Rummenigge"
+    ],
+    "aliases": [
+      "Karl Hajnz Rumenige",
+      "Rummenigge"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1981. godine?",
+    "accepted": [
+      "Karl-Heinz Rummenigge"
+    ],
+    "aliases": [
+      "Karl Hajnz Rumenige",
+      "Rummenigge"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1981. godinu?",
+    "accepted": [
+      "Karl-Heinz Rummenigge"
+    ],
+    "aliases": [
+      "Karl Hajnz Rumenige",
+      "Rummenigge"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1982. godine?",
+    "accepted": [
+      "Paolo Rossi"
+    ],
+    "aliases": [
+      "Paolo Rosi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1982. godinu?",
+    "accepted": [
+      "Paolo Rossi"
+    ],
+    "aliases": [
+      "Paolo Rosi"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1983. godine?",
+    "accepted": [
+      "Michel Platini"
+    ],
+    "aliases": [
+      "Mišel Platini",
+      "Platini"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1983. godinu?",
+    "accepted": [
+      "Michel Platini"
+    ],
+    "aliases": [
+      "Mišel Platini",
+      "Platini"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1984. godine?",
+    "accepted": [
+      "Michel Platini"
+    ],
+    "aliases": [
+      "Mišel Platini",
+      "Platini"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1984. godinu?",
+    "accepted": [
+      "Michel Platini"
+    ],
+    "aliases": [
+      "Mišel Platini",
+      "Platini"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1985. godine?",
+    "accepted": [
+      "Michel Platini"
+    ],
+    "aliases": [
+      "Mišel Platini",
+      "Platini"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1985. godinu?",
+    "accepted": [
+      "Michel Platini"
+    ],
+    "aliases": [
+      "Mišel Platini",
+      "Platini"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1986. godine?",
+    "accepted": [
+      "Ihor Belanov"
+    ],
+    "aliases": [
+      "Igor Belanov"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1986. godinu?",
+    "accepted": [
+      "Ihor Belanov"
+    ],
+    "aliases": [
+      "Igor Belanov"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1987. godine?",
+    "accepted": [
+      "Ruud Gullit"
+    ],
+    "aliases": [
+      "Rut Gulit",
+      "Gullit"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1987. godinu?",
+    "accepted": [
+      "Ruud Gullit"
+    ],
+    "aliases": [
+      "Rut Gulit",
+      "Gullit"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1988. godine?",
+    "accepted": [
+      "Marco van Basten"
+    ],
+    "aliases": [
+      "Van Basten"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1988. godinu?",
+    "accepted": [
+      "Marco van Basten"
+    ],
+    "aliases": [
+      "Van Basten"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1989. godine?",
+    "accepted": [
+      "Marco van Basten"
+    ],
+    "aliases": [
+      "Van Basten"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1989. godinu?",
+    "accepted": [
+      "Marco van Basten"
+    ],
+    "aliases": [
+      "Van Basten"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1990. godine?",
+    "accepted": [
+      "Lothar Matthäus"
+    ],
+    "aliases": [
+      "Lothar Mateus",
+      "Lothar Matthaus"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1990. godinu?",
+    "accepted": [
+      "Lothar Matthäus"
+    ],
+    "aliases": [
+      "Lothar Mateus",
+      "Lothar Matthaus"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1991. godine?",
+    "accepted": [
+      "Jean-Pierre Papin"
+    ],
+    "aliases": [
+      "Žan-Pjer Papan",
+      "Jean Pierre Papin"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1991. godinu?",
+    "accepted": [
+      "Jean-Pierre Papin"
+    ],
+    "aliases": [
+      "Žan-Pjer Papan",
+      "Jean Pierre Papin"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1992. godine?",
+    "accepted": [
+      "Marco van Basten"
+    ],
+    "aliases": [
+      "Van Basten"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1992. godinu?",
+    "accepted": [
+      "Marco van Basten"
+    ],
+    "aliases": [
+      "Van Basten"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1993. godine?",
+    "accepted": [
+      "Roberto Baggio"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1993. godinu?",
+    "accepted": [
+      "Roberto Baggio"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1994. godine?",
+    "accepted": [
+      "Hristo Stoichkov"
+    ],
+    "aliases": [
+      "Hristo Stoičkov",
+      "Stoichkov"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1994. godinu?",
+    "accepted": [
+      "Hristo Stoichkov"
+    ],
+    "aliases": [
+      "Hristo Stoičkov",
+      "Stoichkov"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1995. godine?",
+    "accepted": [
+      "George Weah"
+    ],
+    "aliases": [
+      "Džordž Vea"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1995. godinu?",
+    "accepted": [
+      "George Weah"
+    ],
+    "aliases": [
+      "Džordž Vea"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1996. godine?",
+    "accepted": [
+      "Matthias Sammer"
+    ],
+    "aliases": [
+      "Matijas Zamer"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1996. godinu?",
+    "accepted": [
+      "Matthias Sammer"
+    ],
+    "aliases": [
+      "Matijas Zamer"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1997. godine?",
+    "accepted": [
+      "Ronaldo"
+    ],
+    "aliases": [
+      "Ronaldo Nazario"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1997. godinu?",
+    "accepted": [
+      "Ronaldo"
+    ],
+    "aliases": [
+      "Ronaldo Nazario"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1998. godine?",
+    "accepted": [
+      "Zinédine Zidane"
+    ],
+    "aliases": [
+      "Zinedine Zidane",
+      "Zidan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1998. godinu?",
+    "accepted": [
+      "Zinédine Zidane"
+    ],
+    "aliases": [
+      "Zinedine Zidane",
+      "Zidan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1999. godine?",
+    "accepted": [
+      "Rivaldo"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1999. godinu?",
+    "accepted": [
+      "Rivaldo"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1964. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1964. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1965. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1965. godine?",
+    "accepted": [
+      "Inter Milan"
+    ],
+    "aliases": [
+      "Inter",
+      "Inter Milano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1966. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1966. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1967. godine?",
+    "accepted": [
+      "Celtic"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1967. godine?",
+    "accepted": [
+      "Celtic"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1968. godine?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1968. godine?",
+    "accepted": [
+      "Manchester United"
+    ],
+    "aliases": [
+      "Man U",
+      "Man Utd",
+      "Mančester Junajted"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1969. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1969. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1970. godine?",
+    "accepted": [
+      "Feyenoord"
+    ],
+    "aliases": [
+      "Fejenord"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1970. godine?",
+    "accepted": [
+      "Feyenoord"
+    ],
+    "aliases": [
+      "Fejenord"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1971. godine?",
+    "accepted": [
+      "Ajax"
+    ],
+    "aliases": [
+      "Ajaks"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1971. godine?",
+    "accepted": [
+      "Ajax"
+    ],
+    "aliases": [
+      "Ajaks"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1972. godine?",
+    "accepted": [
+      "Ajax"
+    ],
+    "aliases": [
+      "Ajaks"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1972. godine?",
+    "accepted": [
+      "Ajax"
+    ],
+    "aliases": [
+      "Ajaks"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1973. godine?",
+    "accepted": [
+      "Ajax"
+    ],
+    "aliases": [
+      "Ajaks"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1973. godine?",
+    "accepted": [
+      "Ajax"
+    ],
+    "aliases": [
+      "Ajaks"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1974. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1974. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1975. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1975. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1976. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1976. godine?",
+    "accepted": [
+      "Bayern München"
+    ],
+    "aliases": [
+      "Bajern Minhen",
+      "Bajern"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1977. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1977. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1978. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1978. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1979. godine?",
+    "accepted": [
+      "Nottingham Forest"
+    ],
+    "aliases": [
+      "Notingem Forest"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1979. godine?",
+    "accepted": [
+      "Nottingham Forest"
+    ],
+    "aliases": [
+      "Notingem Forest"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1980. godine?",
+    "accepted": [
+      "Nottingham Forest"
+    ],
+    "aliases": [
+      "Notingem Forest"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1980. godine?",
+    "accepted": [
+      "Nottingham Forest"
+    ],
+    "aliases": [
+      "Notingem Forest"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1981. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1981. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1982. godine?",
+    "accepted": [
+      "Aston Villa"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1982. godine?",
+    "accepted": [
+      "Aston Villa"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1983. godine?",
+    "accepted": [
+      "Hamburg"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio evropski klupski prvak 1983. godine?",
+    "accepted": [
+      "Hamburg"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1972. godine?",
+    "accepted": [
+      "Tottenham Hotspur"
+    ],
+    "aliases": [
+      "Totenhem",
+      "Tottenham"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1972. godine?",
+    "accepted": [
+      "Tottenham Hotspur"
+    ],
+    "aliases": [
+      "Totenhem",
+      "Tottenham"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1973. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1973. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1974. godine?",
+    "accepted": [
+      "Feyenoord"
+    ],
+    "aliases": [
+      "Fejenord"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1974. godine?",
+    "accepted": [
+      "Feyenoord"
+    ],
+    "aliases": [
+      "Fejenord"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1975. godine?",
+    "accepted": [
+      "Borussia Mönchengladbach"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1975. godine?",
+    "accepted": [
+      "Borussia Mönchengladbach"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1976. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1976. godine?",
+    "accepted": [
+      "Liverpool"
+    ],
+    "aliases": [
+      "Liverpul"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1977. godine?",
+    "accepted": [
+      "Juventus"
+    ],
+    "aliases": [
+      "Juve"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1977. godine?",
+    "accepted": [
+      "Juventus"
+    ],
+    "aliases": [
+      "Juve"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1978. godine?",
+    "accepted": [
+      "PSV Eindhoven"
+    ],
+    "aliases": [
+      "PSV"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1978. godine?",
+    "accepted": [
+      "PSV Eindhoven"
+    ],
+    "aliases": [
+      "PSV"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1979. godine?",
+    "accepted": [
+      "Borussia Mönchengladbach"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1979. godine?",
+    "accepted": [
+      "Borussia Mönchengladbach"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1980. godine?",
+    "accepted": [
+      "Eintracht Frankfurt"
+    ],
+    "aliases": [
+      "Ajntraht Frankfurt",
+      "Frankfurt"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1980. godine?",
+    "accepted": [
+      "Eintracht Frankfurt"
+    ],
+    "aliases": [
+      "Ajntraht Frankfurt",
+      "Frankfurt"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1981. godine?",
+    "accepted": [
+      "Ipswich Town"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1981. godine?",
+    "accepted": [
+      "Ipswich Town"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1982. godine?",
+    "accepted": [
+      "IFK Göteborg"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1982. godine?",
+    "accepted": [
+      "IFK Göteborg"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1983. godine?",
+    "accepted": [
+      "Anderlecht"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1983. godine?",
+    "accepted": [
+      "Anderlecht"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1984. godine?",
+    "accepted": [
+      "Tottenham Hotspur"
+    ],
+    "aliases": [
+      "Totenhem",
+      "Tottenham"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1984. godine?",
+    "accepted": [
+      "Tottenham Hotspur"
+    ],
+    "aliases": [
+      "Totenhem",
+      "Tottenham"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1985. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1985. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1986. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1986. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1987. godine?",
+    "accepted": [
+      "IFK Göteborg"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1987. godine?",
+    "accepted": [
+      "IFK Göteborg"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1988. godine?",
+    "accepted": [
+      "Bayer Leverkusen"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1988. godine?",
+    "accepted": [
+      "Bayer Leverkusen"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA/Evropsku ligu 1989. godine?",
+    "accepted": [
+      "Napoli"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "hard",
+    "question": "Ko je bio osvajač drugog najjačeg UEFA klupskog takmičenja 1989. godine?",
+    "accepted": [
+      "Napoli"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1956. godine?",
+    "accepted": [
+      "Stanley Matthews"
+    ],
+    "aliases": [
+      "Stenli Metjuz"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1956. godinu?",
+    "accepted": [
+      "Stanley Matthews"
+    ],
+    "aliases": [
+      "Stenli Metjuz"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1957. godine?",
+    "accepted": [
+      "Alfredo Di Stéfano"
+    ],
+    "aliases": [
+      "Alfredo Di Stefano",
+      "Di Stefano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1957. godinu?",
+    "accepted": [
+      "Alfredo Di Stéfano"
+    ],
+    "aliases": [
+      "Alfredo Di Stefano",
+      "Di Stefano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1958. godine?",
+    "accepted": [
+      "Raymond Kopa"
+    ],
+    "aliases": [
+      "Rejmon Kopa"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1958. godinu?",
+    "accepted": [
+      "Raymond Kopa"
+    ],
+    "aliases": [
+      "Rejmon Kopa"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1959. godine?",
+    "accepted": [
+      "Alfredo Di Stéfano"
+    ],
+    "aliases": [
+      "Alfredo Di Stefano",
+      "Di Stefano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1959. godinu?",
+    "accepted": [
+      "Alfredo Di Stéfano"
+    ],
+    "aliases": [
+      "Alfredo Di Stefano",
+      "Di Stefano"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1960. godine?",
+    "accepted": [
+      "Luis Suárez"
+    ],
+    "aliases": [
+      "Luis Suarez"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1960. godinu?",
+    "accepted": [
+      "Luis Suárez"
+    ],
+    "aliases": [
+      "Luis Suarez"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1961. godine?",
+    "accepted": [
+      "Omar Sívori"
+    ],
+    "aliases": [
+      "Omar Sivori"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1961. godinu?",
+    "accepted": [
+      "Omar Sívori"
+    ],
+    "aliases": [
+      "Omar Sivori"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je osvojio mušku Zlatnu loptu 1962. godine?",
+    "accepted": [
+      "Josef Masopust"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji fudbaler je bio dobitnik Ballon d'Or nagrade za 1962. godinu?",
+    "accepted": [
+      "Josef Masopust"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1956. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je bio evropski klupski prvak 1956. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1957. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je bio evropski klupski prvak 1957. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1958. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je bio evropski klupski prvak 1958. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1959. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je bio evropski klupski prvak 1959. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1960. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je bio evropski klupski prvak 1960. godine?",
+    "accepted": [
+      "Real Madrid"
+    ],
+    "aliases": [
+      "Real"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1961. godine?",
+    "accepted": [
+      "Benfica"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je bio evropski klupski prvak 1961. godine?",
+    "accepted": [
+      "Benfica"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1962. godine?",
+    "accepted": [
+      "Benfica"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je bio evropski klupski prvak 1962. godine?",
+    "accepted": [
+      "Benfica"
+    ],
+    "aliases": [],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji klub je osvojio Kup evropskih šampiona/Ligu prvaka 1963. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Ko je bio evropski klupski prvak 1963. godine?",
+    "accepted": [
+      "AC Milan"
+    ],
+    "aliases": [
+      "Milan"
+    ],
+    "kind": "standard"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Barcelona, Inter Milan?",
+    "accepted": [
+      "Luís Figo",
+      "Ronaldo Nazário",
+      "Samuel Eto'o",
+      "Zlatan Ibrahimović",
+      "Laurent Blanc"
+    ],
+    "aliases": [
+      "Luis Figo",
+      "Ronaldo Nazario",
+      "Samuel Eto",
+      "Samuel Etoo",
+      "Samuel Eto’o",
+      "Zlatan Ibrahimovic",
+      "Loran Blan"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Barcelona, Inter Milan.",
+    "accepted": [
+      "Luís Figo",
+      "Ronaldo Nazário",
+      "Samuel Eto'o",
+      "Zlatan Ibrahimović",
+      "Laurent Blanc"
+    ],
+    "aliases": [
+      "Luis Figo",
+      "Ronaldo Nazario",
+      "Samuel Eto",
+      "Samuel Etoo",
+      "Samuel Eto’o",
+      "Zlatan Ibrahimovic",
+      "Loran Blan"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Barcelona, AC Milan?",
+    "accepted": [
+      "Ronaldinho",
+      "Rivaldo",
+      "Ronaldo Nazário",
+      "Patrick Kluivert",
+      "Edgar Davids",
+      "Zlatan Ibrahimović"
+    ],
+    "aliases": [
+      "Ronaldinjo",
+      "Ronaldo Nazario",
+      "Patrik Klajvert",
+      "Zlatan Ibrahimovic"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Barcelona, AC Milan.",
+    "accepted": [
+      "Ronaldinho",
+      "Rivaldo",
+      "Ronaldo Nazário",
+      "Patrick Kluivert",
+      "Edgar Davids",
+      "Zlatan Ibrahimović"
+    ],
+    "aliases": [
+      "Ronaldinjo",
+      "Ronaldo Nazario",
+      "Patrik Klajvert",
+      "Zlatan Ibrahimovic"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Real Madrid, Manchester United?",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "David Beckham",
+      "Ruud van Nistelrooy",
+      "Ángel Di María",
+      "Raphaël Varane",
+      "Casemiro"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7",
+      "Dejvid Bekam",
+      "Rut van Nistelroj",
+      "Angel Di Maria",
+      "Anhel Di Marija",
+      "Raphael Varane",
+      "Rafael Varan",
+      "Kazemiro"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Real Madrid, Manchester United.",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "David Beckham",
+      "Ruud van Nistelrooy",
+      "Ángel Di María",
+      "Raphaël Varane",
+      "Casemiro"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7",
+      "Dejvid Bekam",
+      "Rut van Nistelroj",
+      "Angel Di Maria",
+      "Anhel Di Marija",
+      "Raphael Varane",
+      "Rafael Varan",
+      "Kazemiro"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Real Madrid, Juventus?",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "Zinédine Zidane",
+      "Fabio Cannavaro",
+      "Sami Khedira",
+      "Gonzalo Higuaín"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7",
+      "Zinedine Zidane",
+      "Zidan",
+      "Fabio Kanavaro",
+      "Sami Kedira",
+      "Gonzalo Iguain",
+      "Gonzalo Higuain"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Real Madrid, Juventus.",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "Zinédine Zidane",
+      "Fabio Cannavaro",
+      "Sami Khedira",
+      "Gonzalo Higuaín"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7",
+      "Zinedine Zidane",
+      "Zidan",
+      "Fabio Kanavaro",
+      "Sami Kedira",
+      "Gonzalo Iguain",
+      "Gonzalo Higuain"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Real Madrid, AC Milan?",
+    "accepted": [
+      "Kaká",
+      "Ronaldo Nazário",
+      "Clarence Seedorf",
+      "David Beckham",
+      "Robinho",
+      "Christian Panucci"
+    ],
+    "aliases": [
+      "Kaka",
+      "Ronaldo Nazario",
+      "Klarens Sidorf",
+      "Dejvid Bekam",
+      "Kristijan Panuči"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Real Madrid, AC Milan.",
+    "accepted": [
+      "Kaká",
+      "Ronaldo Nazário",
+      "Clarence Seedorf",
+      "David Beckham",
+      "Robinho",
+      "Christian Panucci"
+    ],
+    "aliases": [
+      "Kaka",
+      "Ronaldo Nazario",
+      "Klarens Sidorf",
+      "Dejvid Bekam",
+      "Kristijan Panuči"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Barcelona, Paris Saint-Germain?",
+    "accepted": [
+      "Lionel Messi",
+      "Neymar",
+      "Ronaldinho",
+      "Dani Alves"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi",
+      "Nejmar",
+      "Ronaldinjo",
+      "Dani Alveš"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Barcelona, Paris Saint-Germain.",
+    "accepted": [
+      "Lionel Messi",
+      "Neymar",
+      "Ronaldinho",
+      "Dani Alves"
+    ],
+    "aliases": [
+      "Leo Messi",
+      "Lionel Mesi",
+      "Nejmar",
+      "Ronaldinjo",
+      "Dani Alveš"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Arsenal, Barcelona?",
+    "accepted": [
+      "Thierry Henry",
+      "Cesc Fàbregas",
+      "Marc Overmars",
+      "Alex Song",
+      "Alexander Hleb",
+      "Thomas Vermaelen"
+    ],
+    "aliases": [
+      "Tjeri Anri",
+      "Cesc Fabregas",
+      "Ses Fabregas",
+      "Mark Overmars",
+      "Aleks Song",
+      "Aleksandar Hleb",
+      "Tomas Vermalen"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Arsenal, Barcelona.",
+    "accepted": [
+      "Thierry Henry",
+      "Cesc Fàbregas",
+      "Marc Overmars",
+      "Alex Song",
+      "Alexander Hleb",
+      "Thomas Vermaelen"
+    ],
+    "aliases": [
+      "Tjeri Anri",
+      "Cesc Fabregas",
+      "Ses Fabregas",
+      "Mark Overmars",
+      "Aleks Song",
+      "Aleksandar Hleb",
+      "Tomas Vermalen"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Chelsea, Real Madrid?",
+    "accepted": [
+      "Eden Hazard",
+      "Thibaut Courtois",
+      "Arjen Robben",
+      "Ricardo Carvalho",
+      "Michael Essien"
+    ],
+    "aliases": [
+      "Eden Azar",
+      "Tibo Kurtoa",
+      "Arjen Roben",
+      "Rikardo Karvaljo",
+      "Majkl Esijen"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Chelsea, Real Madrid.",
+    "accepted": [
+      "Eden Hazard",
+      "Thibaut Courtois",
+      "Arjen Robben",
+      "Ricardo Carvalho",
+      "Michael Essien"
+    ],
+    "aliases": [
+      "Eden Azar",
+      "Tibo Kurtoa",
+      "Arjen Roben",
+      "Rikardo Karvaljo",
+      "Majkl Esijen"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Manchester City, Barcelona?",
+    "accepted": [
+      "Yaya Touré",
+      "Claudio Bravo",
+      "Eric García",
+      "Ferran Torres",
+      "João Cancelo"
+    ],
+    "aliases": [
+      "Yaya Ture",
+      "Klaudio Bravo",
+      "Eric Garcia",
+      "Feran Tores",
+      "Žoao Kanselo",
+      "Joao Cancelo"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Manchester City, Barcelona.",
+    "accepted": [
+      "Yaya Touré",
+      "Claudio Bravo",
+      "Eric García",
+      "Ferran Torres",
+      "João Cancelo"
+    ],
+    "aliases": [
+      "Yaya Ture",
+      "Klaudio Bravo",
+      "Eric Garcia",
+      "Feran Tores",
+      "Žoao Kanselo",
+      "Joao Cancelo"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Manchester United, Juventus?",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "Paul Pogba",
+      "Patrice Evra",
+      "Carlos Tévez",
+      "Ángel Di María"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7",
+      "Pol Pogba",
+      "Patris Evra",
+      "Karlos Tevez",
+      "Angel Di Maria",
+      "Anhel Di Marija"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Manchester United, Juventus.",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "Paul Pogba",
+      "Patrice Evra",
+      "Carlos Tévez",
+      "Ángel Di María"
+    ],
+    "aliases": [
+      "Kristijano Ronaldo",
+      "CR7",
+      "Pol Pogba",
+      "Patris Evra",
+      "Karlos Tevez",
+      "Angel Di Maria",
+      "Anhel Di Marija"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Inter Milan, Chelsea?",
+    "accepted": [
+      "Samuel Eto'o",
+      "Hernán Crespo",
+      "Juan Sebastián Verón",
+      "Romelu Lukaku"
+    ],
+    "aliases": [
+      "Samuel Eto",
+      "Samuel Etoo",
+      "Samuel Eto’o",
+      "Ernan Krespo",
+      "Huan Sebastian Veron"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Inter Milan, Chelsea.",
+    "accepted": [
+      "Samuel Eto'o",
+      "Hernán Crespo",
+      "Juan Sebastián Verón",
+      "Romelu Lukaku"
+    ],
+    "aliases": [
+      "Samuel Eto",
+      "Samuel Etoo",
+      "Samuel Eto’o",
+      "Ernan Krespo",
+      "Huan Sebastian Veron"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Inter Milan, Juventus?",
+    "accepted": [
+      "Zlatan Ibrahimović",
+      "Christian Vieri",
+      "Fabio Cannavaro",
+      "Andrea Pirlo"
+    ],
+    "aliases": [
+      "Zlatan Ibrahimovic",
+      "Kristijan Vijeri",
+      "Fabio Kanavaro"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Inter Milan, Juventus.",
+    "accepted": [
+      "Zlatan Ibrahimović",
+      "Christian Vieri",
+      "Fabio Cannavaro",
+      "Andrea Pirlo"
+    ],
+    "aliases": [
+      "Zlatan Ibrahimovic",
+      "Kristijan Vijeri",
+      "Fabio Kanavaro"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: AC Milan, Juventus?",
+    "accepted": [
+      "Andrea Pirlo",
+      "Zlatan Ibrahimović",
+      "Leonardo Bonucci",
+      "Gonzalo Higuaín",
+      "Edgar Davids",
+      "Filippo Inzaghi"
+    ],
+    "aliases": [
+      "Zlatan Ibrahimovic",
+      "Leonardo Bonuči",
+      "Gonzalo Iguain",
+      "Gonzalo Higuain",
+      "Filipo Inzagi"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: AC Milan, Juventus.",
+    "accepted": [
+      "Andrea Pirlo",
+      "Zlatan Ibrahimović",
+      "Leonardo Bonucci",
+      "Gonzalo Higuaín",
+      "Edgar Davids",
+      "Filippo Inzaghi"
+    ],
+    "aliases": [
+      "Zlatan Ibrahimovic",
+      "Leonardo Bonuči",
+      "Gonzalo Iguain",
+      "Gonzalo Higuain",
+      "Filipo Inzagi"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: AC Milan, Chelsea?",
+    "accepted": [
+      "Andriy Shevchenko",
+      "Olivier Giroud",
+      "Christian Pulisic",
+      "Fikayo Tomori",
+      "Tiemoué Bakayoko",
+      "Mario Pašalić"
+    ],
+    "aliases": [
+      "Andrij Ševčenko",
+      "Andrij Shevchenko",
+      "Olivije Žiru",
+      "Olivier Ziru",
+      "Kristijan Pulišić",
+      "Kristijan Pulisic",
+      "Fikajo Tomori",
+      "Tiemue Bakajoko",
+      "Mario Pasalic"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: AC Milan, Chelsea.",
+    "accepted": [
+      "Andriy Shevchenko",
+      "Olivier Giroud",
+      "Christian Pulisic",
+      "Fikayo Tomori",
+      "Tiemoué Bakayoko",
+      "Mario Pašalić"
+    ],
+    "aliases": [
+      "Andrij Ševčenko",
+      "Andrij Shevchenko",
+      "Olivije Žiru",
+      "Olivier Ziru",
+      "Kristijan Pulišić",
+      "Kristijan Pulisic",
+      "Fikajo Tomori",
+      "Tiemue Bakajoko",
+      "Mario Pasalic"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Atlético de Madrid, Chelsea?",
+    "accepted": [
+      "Thibaut Courtois",
+      "Diego Costa",
+      "Filipe Luís",
+      "Fernando Torres",
+      "Saúl Ñíguez",
+      "João Félix"
+    ],
+    "aliases": [
+      "Tibo Kurtoa",
+      "Dijego Kosta",
+      "Filipe Luis",
+      "Fernando Tores",
+      "Saul Nigez",
+      "Žoao Feliks",
+      "Joao Felix"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Atlético de Madrid, Chelsea.",
+    "accepted": [
+      "Thibaut Courtois",
+      "Diego Costa",
+      "Filipe Luís",
+      "Fernando Torres",
+      "Saúl Ñíguez",
+      "João Félix"
+    ],
+    "aliases": [
+      "Tibo Kurtoa",
+      "Dijego Kosta",
+      "Filipe Luis",
+      "Fernando Tores",
+      "Saul Nigez",
+      "Žoao Feliks",
+      "Joao Felix"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Liverpool, Barcelona?",
+    "accepted": [
+      "Luis Suárez",
+      "Javier Mascherano",
+      "Philippe Coutinho",
+      "Luis García"
+    ],
+    "aliases": [
+      "Luis Suarez",
+      "Havijer Maskerano",
+      "Filip Kutinjo",
+      "Luis Garcia"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Liverpool, Barcelona.",
+    "accepted": [
+      "Luis Suárez",
+      "Javier Mascherano",
+      "Philippe Coutinho",
+      "Luis García"
+    ],
+    "aliases": [
+      "Luis Suarez",
+      "Havijer Maskerano",
+      "Filip Kutinjo",
+      "Luis Garcia"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Arsenal, Chelsea?",
+    "accepted": [
+      "Cesc Fàbregas",
+      "Ashley Cole",
+      "Petr Čech",
+      "Olivier Giroud",
+      "David Luiz",
+      "Willian",
+      "Jorginho"
+    ],
+    "aliases": [
+      "Cesc Fabregas",
+      "Ses Fabregas",
+      "Ešli Kol",
+      "Petr Cech",
+      "Petr Čeh",
+      "Olivije Žiru",
+      "Olivier Ziru",
+      "Vilijan",
+      "Đorđinjo"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Arsenal, Chelsea.",
+    "accepted": [
+      "Cesc Fàbregas",
+      "Ashley Cole",
+      "Petr Čech",
+      "Olivier Giroud",
+      "David Luiz",
+      "Willian",
+      "Jorginho"
+    ],
+    "aliases": [
+      "Cesc Fabregas",
+      "Ses Fabregas",
+      "Ešli Kol",
+      "Petr Cech",
+      "Petr Čeh",
+      "Olivije Žiru",
+      "Olivier Ziru",
+      "Vilijan",
+      "Đorđinjo"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Borussia Dortmund, Bayern München?",
+    "accepted": [
+      "Robert Lewandowski",
+      "Mats Hummels",
+      "Mario Götze"
+    ],
+    "aliases": [
+      "Robert Levandovski",
+      "Mario Gotze"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Borussia Dortmund, Bayern München.",
+    "accepted": [
+      "Robert Lewandowski",
+      "Mats Hummels",
+      "Mario Götze"
+    ],
+    "aliases": [
+      "Robert Levandovski",
+      "Mario Gotze"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Napoli, Juventus?",
+    "accepted": [
+      "Gonzalo Higuaín",
+      "Fabio Quagliarella"
+    ],
+    "aliases": [
+      "Gonzalo Iguain",
+      "Gonzalo Higuain",
+      "Fabio Kvaljarela"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Napoli, Juventus.",
+    "accepted": [
+      "Gonzalo Higuaín",
+      "Fabio Quagliarella"
+    ],
+    "aliases": [
+      "Gonzalo Iguain",
+      "Gonzalo Higuain",
+      "Fabio Kvaljarela"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Tottenham Hotspur, Real Madrid?",
+    "accepted": [
+      "Gareth Bale",
+      "Luka Modrić",
+      "Rafael van der Vaart",
+      "Sergio Reguilón",
+      "Jonathan Woodgate"
+    ],
+    "aliases": [
+      "Geret Bejl",
+      "Luka Modric",
+      "Rafael van der Vart",
+      "Sergio Reguilon",
+      "Džonatan Vudgejt"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Tottenham Hotspur, Real Madrid.",
+    "accepted": [
+      "Gareth Bale",
+      "Luka Modrić",
+      "Rafael van der Vaart",
+      "Sergio Reguilón",
+      "Jonathan Woodgate"
+    ],
+    "aliases": [
+      "Geret Bejl",
+      "Luka Modric",
+      "Rafael van der Vart",
+      "Sergio Reguilon",
+      "Džonatan Vudgejt"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Roma, Inter Milan?",
+    "accepted": [
+      "Edin Džeko",
+      "Radja Nainggolan",
+      "Cristian Chivu",
+      "Aleksandar Kolarov",
+      "Amantino Mancini"
+    ],
+    "aliases": [
+      "Edin Dzeko",
+      "Radža Naingolan",
+      "Kristijan Kivu",
+      "Amantino Manćini"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Roma, Inter Milan.",
+    "accepted": [
+      "Edin Džeko",
+      "Radja Nainggolan",
+      "Cristian Chivu",
+      "Aleksandar Kolarov",
+      "Amantino Mancini"
+    ],
+    "aliases": [
+      "Edin Dzeko",
+      "Radža Naingolan",
+      "Kristijan Kivu",
+      "Amantino Manćini"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Manchester City, Arsenal?",
+    "accepted": [
+      "Samir Nasri",
+      "Kolo Touré",
+      "Emmanuel Adebayor",
+      "Gaël Clichy",
+      "Bacary Sagna",
+      "Gabriel Jesus",
+      "Oleksandr Zinchenko",
+      "Raheem Sterling"
+    ],
+    "aliases": [
+      "Kolo Ture",
+      "Emanuel Adebajor",
+      "Gael Kliši",
+      "Bakari Sagna",
+      "Gabrijel Žezus",
+      "Oleksandar Zinčenko",
+      "Rahim Sterling"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Manchester City, Arsenal.",
+    "accepted": [
+      "Samir Nasri",
+      "Kolo Touré",
+      "Emmanuel Adebayor",
+      "Gaël Clichy",
+      "Bacary Sagna",
+      "Gabriel Jesus",
+      "Oleksandr Zinchenko",
+      "Raheem Sterling"
+    ],
+    "aliases": [
+      "Kolo Ture",
+      "Emanuel Adebajor",
+      "Gael Kliši",
+      "Bakari Sagna",
+      "Gabrijel Žezus",
+      "Oleksandar Zinčenko",
+      "Rahim Sterling"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Sevilla, Barcelona?",
+    "accepted": [
+      "Ivan Rakitić",
+      "Dani Alves",
+      "Adriano",
+      "Seydou Keita"
+    ],
+    "aliases": [
+      "Ivan Rakitic",
+      "Dani Alveš",
+      "Adrijano",
+      "Sejdu Keita"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Sevilla, Barcelona.",
+    "accepted": [
+      "Ivan Rakitić",
+      "Dani Alves",
+      "Adriano",
+      "Seydou Keita"
+    ],
+    "aliases": [
+      "Ivan Rakitic",
+      "Dani Alveš",
+      "Adrijano",
+      "Sejdu Keita"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Chelsea, Barcelona?",
+    "accepted": [
+      "Cesc Fàbregas",
+      "Pedro",
+      "Deco",
+      "Juliano Belletti",
+      "Samuel Eto'o"
+    ],
+    "aliases": [
+      "Cesc Fabregas",
+      "Ses Fabregas",
+      "Deko",
+      "Julijano Beletti",
+      "Samuel Eto",
+      "Samuel Etoo",
+      "Samuel Eto’o"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Chelsea, Barcelona.",
+    "accepted": [
+      "Cesc Fàbregas",
+      "Pedro",
+      "Deco",
+      "Juliano Belletti",
+      "Samuel Eto'o"
+    ],
+    "aliases": [
+      "Cesc Fabregas",
+      "Ses Fabregas",
+      "Deko",
+      "Julijano Beletti",
+      "Samuel Eto",
+      "Samuel Etoo",
+      "Samuel Eto’o"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Bayern München, Manchester City?",
+    "accepted": [
+      "Leroy Sané",
+      "João Cancelo"
+    ],
+    "aliases": [
+      "Leroy Sane",
+      "Žoao Kanselo",
+      "Joao Cancelo"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Bayern München, Manchester City.",
+    "accepted": [
+      "Leroy Sané",
+      "João Cancelo"
+    ],
+    "aliases": [
+      "Leroy Sane",
+      "Žoao Kanselo",
+      "Joao Cancelo"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Monaco, Paris Saint-Germain?",
+    "accepted": [
+      "Kylian Mbappé"
+    ],
+    "aliases": [
+      "Kilijan Mbape",
+      "Kylian Mbappe"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Monaco, Paris Saint-Germain.",
+    "accepted": [
+      "Kylian Mbappé"
+    ],
+    "aliases": [
+      "Kilijan Mbape",
+      "Kylian Mbappe"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Barcelona, Juventus?",
+    "accepted": [
+      "Dani Alves",
+      "Arthur Melo",
+      "Miralem Pjanić",
+      "Gianluca Zambrotta"
+    ],
+    "aliases": [
+      "Dani Alveš",
+      "Artur Melo",
+      "Miralem Pjanic",
+      "Đanluka Zambrota"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Barcelona, Juventus.",
+    "accepted": [
+      "Dani Alves",
+      "Arthur Melo",
+      "Miralem Pjanić",
+      "Gianluca Zambrotta"
+    ],
+    "aliases": [
+      "Dani Alveš",
+      "Artur Melo",
+      "Miralem Pjanic",
+      "Đanluka Zambrota"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Manchester United, Real Madrid, LA Galaxy?",
+    "accepted": [
+      "David Beckham"
+    ],
+    "aliases": [
+      "Dejvid Bekam"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Manchester United, Real Madrid, LA Galaxy.",
+    "accepted": [
+      "David Beckham"
+    ],
+    "aliases": [
+      "Dejvid Bekam"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Liverpool, Real Madrid, Bayern München?",
+    "accepted": [
+      "Xabi Alonso"
+    ],
+    "aliases": [
+      "Šabi Alonso",
+      "Sabi Alonso"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Liverpool, Real Madrid, Bayern München.",
+    "accepted": [
+      "Xabi Alonso"
+    ],
+    "aliases": [
+      "Šabi Alonso",
+      "Sabi Alonso"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Borussia Dortmund, Bayern München, Barcelona?",
+    "accepted": [
+      "Robert Lewandowski"
+    ],
+    "aliases": [
+      "Robert Levandovski"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Borussia Dortmund, Bayern München, Barcelona.",
+    "accepted": [
+      "Robert Lewandowski"
+    ],
+    "aliases": [
+      "Robert Levandovski"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Arsenal, Barcelona, Chelsea?",
+    "accepted": [
+      "Cesc Fàbregas"
+    ],
+    "aliases": [
+      "Cesc Fabregas",
+      "Ses Fabregas"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Arsenal, Barcelona, Chelsea.",
+    "accepted": [
+      "Cesc Fàbregas"
+    ],
+    "aliases": [
+      "Cesc Fabregas",
+      "Ses Fabregas"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Juventus, Real Madrid, Bordeaux?",
+    "accepted": [
+      "Zinédine Zidane"
+    ],
+    "aliases": [
+      "Zinedine Zidane",
+      "Zidan"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Juventus, Real Madrid, Bordeaux.",
+    "accepted": [
+      "Zinédine Zidane"
+    ],
+    "aliases": [
+      "Zinedine Zidane",
+      "Zidan"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Chelsea, AC Milan, Dynamo Kyiv?",
+    "accepted": [
+      "Andriy Shevchenko"
+    ],
+    "aliases": [
+      "Andrij Ševčenko",
+      "Andrij Shevchenko"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Chelsea, AC Milan, Dynamo Kyiv.",
+    "accepted": [
+      "Andriy Shevchenko"
+    ],
+    "aliases": [
+      "Andrij Ševčenko",
+      "Andrij Shevchenko"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Inter Milan, Barcelona, Chelsea?",
+    "accepted": [
+      "Samuel Eto'o"
+    ],
+    "aliases": [
+      "Samuel Eto",
+      "Samuel Etoo",
+      "Samuel Eto’o"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Inter Milan, Barcelona, Chelsea.",
+    "accepted": [
+      "Samuel Eto'o"
+    ],
+    "aliases": [
+      "Samuel Eto",
+      "Samuel Etoo",
+      "Samuel Eto’o"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Koji je igrač nastupao za sve ove klubove: Barcelona, Real Madrid, AC Milan?",
+    "accepted": [
+      "Ronaldo Nazário"
+    ],
+    "aliases": [
+      "Ronaldo Nazario"
+    ],
+    "kind": "club_history"
+  },
+  {
+    "level": "elite",
+    "question": "Navedi fudbalera koji je igrao za svaki od navedenih timova: Barcelona, Real Madrid, AC Milan.",
+    "accepted": [
+      "Ronaldo Nazário"
+    ],
+    "aliases": [
+      "Ronaldo Nazario"
+    ],
+    "kind": "club_history"
+  }
+]
